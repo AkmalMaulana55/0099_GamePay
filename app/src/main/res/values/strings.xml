@@ -1,3 +1,33 @@
 <resources>
-    <string name="app_name">GamePay_Project</string>
+    <string name="app_name">GamePay</string>
+    <string name="login">Masuk</string>
+    <string name="register">Daftar</string>
+    <string name="daftar_game">Daftar Game</string>
+    <string name="detail_game">Detail Game</string>
+    <string name="entry_game">Tambah Game</string>
+    <string name="edit_game">Ubah Game</string>
+    <string name="entry_pesanan">Buat Pesanan</string>
+    <string name="detail_pesanan">Detail Pesanan</string>
+    <string name="riwayat">Riwayat Pesanan</string>
+    <string name="struk">Struk Tersimpan</string>
+    <string name="profil">Profil</string>
+    <string name="paket_admin">Kelola Paket</string>
+    <string name="entry_paket">Tambah Paket</string>
+    <string name="edit_paket">Ubah Paket</string>
+    <string name="pesanan_masuk">Pesanan Masuk</string>
+    <string name="detail_pesanan_admin">Verifikasi Pesanan</string>
+    <string name="pengguna">Kelola Pengguna</string>
+    <string name="entry_pengguna">Tambah Pengguna</string>
+    <string name="edit_pengguna">Ubah Pengguna</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="hapus">Hapus</string>
+    <string name="ya">Ya</string>
+    <string name="tidak">Tidak</string>
+    <string name="perhatian">Perhatian</string>
+    <string name="tanya_hapus">Apakah Anda yakin ingin menghapus data ini?</string>
+    <string name="kembali">Kembali</string>
+    <string name="coba_lagi">Coba Lagi</string>
+    <string name="gagal_memuat">Gagal memuat data. Periksa koneksi ke server.</string>
+    <string name="wajib_diisi">* Semua kolom wajib diisi</string>
+    <string name="simulasi">Pembayaran bersifat simulasi. Tidak ada uang sungguhan yang diproses.</string>
 </resources>
