@@ -1,58 +1,54 @@
 package com.example.gamepay_project.ui.theme
 
-import android.app.Activity
-import android.os.Build
-import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
-import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
 
-private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
+private val SkemaGelap = darkColorScheme(
+    primary = Amber,
+    onPrimary = TeksDiAtasAmber,
+    primaryContainer = Color(0xFF2B2412),
+    onPrimaryContainer = Color(0xFFFDE9B8),
+    secondary = AmberTerang,
+    onSecondary = TeksDiAtasAmber,
+    secondaryContainer = Color(0xFF3D2E0F),
+    onSecondaryContainer = Amber,
+    background = LatarGelap,
+    onBackground = TeksUtama,
+    surface = LatarGelap,
+    onSurface = TeksUtama,
+    surfaceVariant = PermukaanGelap,
+    onSurfaceVariant = TeksRedup,
+    surfaceContainerLowest = PermukaanCekung,
+    surfaceContainerLow = PermukaanGelap,
+    surfaceContainer = PermukaanGelap,
+    surfaceContainerHigh = PermukaanGelap,
+    surfaceContainerHighest = PermukaanGelap,
+    outline = GarisTepi,
+    outlineVariant = GarisTepi,
+    error = Merah,
+    onError = Color.White
 )
 
-private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
+private val BentukGamePay = Shapes(
+    extraSmall = RoundedCornerShape(8.dp),
+    small = RoundedCornerShape(12.dp),
+    medium = RoundedCornerShape(16.dp),
+    large = RoundedCornerShape(20.dp),
+    extraLarge = RoundedCornerShape(28.dp)
 )
 
+// Nama fungsi ini harus sama dengan yang dipanggil di MainActivity (samakan dengan nama di Theme.kt lamamu)
 @Composable
-fun GamePay_ProjectTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
-    content: @Composable () -> Unit
-) {
-    val colorScheme = when {
-        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
-            val context = LocalContext.current
-            if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
-        }
-
-        darkTheme -> DarkColorScheme
-        else -> LightColorScheme
-    }
-
+fun GamePay_ProjectTheme(content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = colorScheme,
+        colorScheme = SkemaGelap,
         typography = Typography,
+        shapes = BentukGamePay,
         content = content
     )
 }
