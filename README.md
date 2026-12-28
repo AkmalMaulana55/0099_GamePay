@@ -23,3 +23,18 @@ Berikut adalah linimasa pengembangan aplikasi Android GamePay yang direkonstruks
 - **Sinkronisasi Repository** (`0af1004`): Merge remote-tracking branch origin/master.
 - **Utilitas File & Format** (`af74fdd`): Cek dan salin bukti bayar, struk .txt, serta format rupiah dan tanggal.
 - **Repository & Implementasi Jaringan** (`765c93a`, `8fd5ac6`, `da8a840`, `5e232df`, `570a0b1`): Repository dan implementasi jaringan untuk data game, paket, pesanan, user dan profil, serta login, register, dan logout.
+- **Container Dependensi** (`f541997`): Container dependensi jaringan dan repository serta class Application GamePay.
+
+### 📅 Minggu 6 (27 Desember 2026 - 29 Desember 2026)
+
+- **State UI & Helper Load Data** (`89ad7b1`): State status UI generik dan helper pembungkus load data.
+- **ViewModel Autentikasi** (`9866a74`, `78d9136`): ViewModel alur login dan register.
+- **ViewModel Fitur Pelanggan** (`63c71ab`, `d45f09c`, `b7a12af`, `fe54832`, `a4de893`): List dan pencarian game di beranda, detail game dan list paket, pembuatan pesanan baru, detail pesanan (upload bukti, ubah status, simpan struk), serta riwayat pesanan dengan filter status.
+- **ViewModel Profil** (`e7fb142`, `5941ca4`): Cek dan edit profil serta logout.
+- **ViewModel Admin** (`5838bb7`, `d5f4bfc`, `3f18497`): Edit game, detail dan hapus game, serta kumpulan ViewModel untuk pengelolaan data di sisi admin.
+- **Penyedia ViewModel & Navigasi** (`9e555ac`, `404f15e`, `b61e914`, `09176d7`): Factory penyedia semua ViewModel, kontrak rute destinasi, root navigasi dengan pindah tab dan mapping rute, serta pembaruan MainActivity.
+- **Sinkronisasi Repository** (`b550a2e`): Merge remote-tracking branch origin/master.
+- **Komponen UI Bersama** (`3383fcc`, `3b42e82`, `54bf898`): Top bar dan tombol back, komponen umum (chip status, banner simulasi, bottom bar), serta kerangka tata letak layar.
+- **Tampilan Autentikasi** (`1af752b`): Halaman login.
+- **Tampilan Pelanggan** (`c228b14`, `66b1180`, `bbceaaa`, `06ec31a`): Beranda list game, form buat pesanan, detail pesanan dengan upload bukti dan tombol aksi status, serta detail game, riwayat, struk, dan profil.
+- **Tampilan Admin** (`24d7f78`, `dc6e366`): Pengelolaan game dan paket, serta pengelolaan pesanan masuk dan pengguna.
