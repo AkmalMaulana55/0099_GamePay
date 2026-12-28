@@ -38,3 +38,4 @@ Berikut adalah linimasa pengembangan aplikasi Android GamePay yang direkonstruks
 - **Tampilan Autentikasi** (`1af752b`): Halaman login.
 - **Tampilan Pelanggan** (`c228b14`, `66b1180`, `bbceaaa`, `06ec31a`): Beranda list game, form buat pesanan, detail pesanan dengan upload bukti dan tombol aksi status, serta detail game, riwayat, struk, dan profil.
 - **Tampilan Admin** (`24d7f78`, `dc6e366`): Pengelolaan game dan paket, serta pengelolaan pesanan masuk dan pengguna.
+- **Tampilan** (`9d92c32`): Mengubah tapilan keseluruhannya.
